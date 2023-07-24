@@ -35,6 +35,7 @@ export default function Highlight() {
         <nav
           style={{
             fontFamily: "nanumgothic",
+            fontSize: "0.6em",
             display: "flex",
             justifyContent: "space-between",
             padding: "2%",
@@ -77,7 +78,7 @@ export default function Highlight() {
             marginBottom: "3%",
           }}
         >
-          자상한 농부 설거지 비누
+          코코넛 세안 비누
         </h2>
         <p
           style={{
@@ -91,7 +92,7 @@ export default function Highlight() {
         </p>
       </div>
       <div style={{ width: "100%", display: "flex", justifyContent: "center" }}>
-        <img src="/images/buy.png" alt="store" width="50%" height="auto" />
+        <img src="/images/buy.png" alt="store" width="65%" height="auto" />
       </div>
     </>
   );

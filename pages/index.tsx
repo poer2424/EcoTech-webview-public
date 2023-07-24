@@ -72,7 +72,7 @@ export default function Home() {
             display: "flex",
             justifyContent: "space-around",
             width: "100%",
-            fontSize: "2em",
+            fontSize: "1em",
           }}
         >
           <li>베스트</li>
@@ -97,7 +97,7 @@ export default function Home() {
             style={{
               fontFamily: "gaegu",
               textAlign: "start",
-              fontSize: "250%",
+              fontSize: "150%",
               textShadow: "0 4px 4px rgba(0, 0, 0, 0.25)",
             }}
           >
@@ -106,12 +106,12 @@ export default function Home() {
           <p
             style={{
               fontFamily: "nanumgothic",
-              fontSize: "150%",
+              fontSize: "100%",
               color: "#CCCCCC",
               textShadow: "0 4px 4px rgba(0, 0, 0, 0.25)",
             }}
           >
-            광고
+            광고&nbsp;&nbsp;
           </p>
         </div>
         <div style={{ display: "flex", justifyContent: "space-evenly" }}>
@@ -125,6 +125,7 @@ export default function Home() {
                 flexDirection: "column",
                 justifyContent: "space-between",
                 fontFamily: "nanumgothic",
+                marginBottom: "5%"
               }}
             >
               <img
@@ -139,6 +140,7 @@ export default function Home() {
               />
               <p
                 style={{
+                  fontSize: "90%",
                   fontWeight: "bold",
                   textShadow: "0 4px 4px rgba(0, 0, 0, 0.25)",
                   marginBottom: "3%",
@@ -167,7 +169,7 @@ export default function Home() {
             style={{
               fontFamily: "gaegu",
               textAlign: "start",
-              fontSize: "250%",
+              fontSize: "150%",
             }}
           >
             &nbsp;&nbsp;인기
@@ -175,12 +177,12 @@ export default function Home() {
           <p
             style={{
               fontFamily: "cutefont",
-              fontSize: "200%",
+              fontSize: "150%",
               color: "#FFD600",
               textShadow: "0 4px 4px rgba(0, 0, 0, 0.25)",
             }}
           >
-            더보기
+            더보기&nbsp;&nbsp;
           </p>
         </div>
         <div style={{ display: "flex", justifyContent: "space-evenly" }}>
@@ -223,6 +225,7 @@ export default function Home() {
               )}
               <p
                 style={{
+                  fontSize: "90%",
                   fontWeight: "bold",
                   marginBottom: "3%",
                 }}
