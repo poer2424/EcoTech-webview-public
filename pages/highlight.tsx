@@ -125,7 +125,7 @@ export default function Highlight() {
               fontFamily: "nanumgothic_exbold",
               fontWeight: "bolder",
               borderBottom: "4px solid #000",
-              paddingBottom: "1%",
+              paddingBottom: "0.5%",
             }}
           >
             상세정보
@@ -134,16 +134,7 @@ export default function Highlight() {
           <li>Q&A</li>
         </ul>
       </nav>
-      <div
-        style={{
-          width: "100%",
-          position: "absolute", // 절대 위치를 가진 요소
-          top: "45%", // 상위 요소에 대해 얼마나 아래에 위치할지 설정
-          left: "10%",
-        }}
-      >
-        <img src="/images/line.png" alt="tree" width="80%" height="auto" />
-      </div>
+      <hr style={{margin: "0", padding: "0"}}></hr>
     </>
   );
 }
