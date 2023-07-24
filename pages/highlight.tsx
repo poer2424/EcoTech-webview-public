@@ -42,6 +42,7 @@ export default function Highlight() {
           style={{
             listStyle: "none",
             padding: "0",
+            marginBottom:"6%",
             display: "flex",
             justifyContent: "space-around",
             width: "100%",
@@ -58,13 +59,13 @@ export default function Highlight() {
         <img
           src="/images/product4_x3.png"
           alt="product image"
-          style={{ width: "80%", objectFit: "cover", marginBottom: "20%" }}
+          style={{ width: "80%", objectFit: "cover", marginBottom: "16%" }}
         />
         <h2
           style={{
             fontFamily: "nanumgothic",
             fontWeight: "bold",
-            fontSize: "1.5em",
+            fontSize: "1.3em",
             marginBottom: "2%",
           }}
         >
@@ -75,7 +76,7 @@ export default function Highlight() {
             fontFamily: "nanumgothic_exbold",
             fontWeight: "bolder",
             fontSize: "1.5em",
-            marginBottom: "13%",
+            marginBottom: "8%",
           }}
         >
           6,000 원
