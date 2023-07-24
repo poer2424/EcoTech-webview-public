@@ -91,8 +91,58 @@ export default function Highlight() {
           6,000 원
         </p>
       </div>
-      <div style={{ width: "100%", display: "flex", justifyContent: "center" }}>
+      <div
+        style={{
+          width: "100%",
+          display: "flex",
+          justifyContent: "center",
+          marginBottom: "5%",
+        }}
+      >
         <img src="/images/buy.png" alt="store" width="65%" height="auto" />
+      </div>
+      <nav
+        style={{
+          display: "flex",
+          justifyContent: "space-between",
+          padding: "2%",
+          position: "relative",
+        }}
+      >
+        <ul
+          style={{
+            fontStyle: "nanumgothic",
+            listStyle: "none",
+            padding: "0",
+            display: "flex",
+            justifyContent: "space-around",
+            width: "100%",
+            fontSize: "1em",
+          }}
+        >
+          <li
+            style={{
+              fontFamily: "nanumgothic_exbold",
+              fontWeight: "bolder",
+              borderBottom: "4px solid #000",
+              paddingBottom: "1%",
+            }}
+          >
+            상세정보
+          </li>
+          <li>리뷰</li>
+          <li>Q&A</li>
+        </ul>
+      </nav>
+      <div
+        style={{
+          width: "100%",
+          position: "absolute", // 절대 위치를 가진 요소
+          top: "45%", // 상위 요소에 대해 얼마나 아래에 위치할지 설정
+          left: "10%",
+        }}
+      >
+        <img src="/images/line.png" alt="tree" width="80%" height="auto" />
       </div>
     </>
   );
