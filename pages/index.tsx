@@ -1,5 +1,6 @@
 import Head from "next/head";
 import Link from "next/link";
+import { FiSearch, FiShoppingCart } from "react-icons/fi";
 export default function Home() {
   const products_upper = [
     {
@@ -42,20 +43,15 @@ export default function Home() {
         }}
       >
         <div style={{ width: "7%" }}>
-          <img src="/images/store.png" alt="store" width="100%" height="auto" />
+          <FiShoppingCart size="100%" />
         </div>
         <div>
           <h1 style={{ fontFamily: "omyu_pretty", color: "#4E554C" }}>
             에코 스토어
           </h1>
         </div>
-        <div style={{ width: "10%" }}>
-          <img
-            src="/images/search.png"
-            alt="search"
-            width="100%"
-            height="auto"
-          />
+        <div style={{ width: "7%" }}>
+          <FiSearch size="100%" />
         </div>
       </div>
       <nav
