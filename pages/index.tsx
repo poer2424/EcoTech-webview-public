@@ -125,7 +125,7 @@ export default function Home() {
                 flexDirection: "column",
                 justifyContent: "space-between",
                 fontFamily: "nanumgothic",
-                marginBottom: "5%"
+                marginBottom: "5%",
               }}
             >
               <img

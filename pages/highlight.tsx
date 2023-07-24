@@ -68,14 +68,14 @@ export default function Highlight() {
         <img
           src="/images/product4_x3.png"
           alt="product image"
-          style={{ width: "60%", objectFit: "cover", marginBottom: "5%" }}
+          style={{ width: "80%", objectFit: "cover", marginBottom: "8%" }}
         />
         <h2
           style={{
             fontFamily: "nanumgothic",
             fontWeight: "bold",
             fontSize: "1.5em",
-            marginBottom: "3%",
+            marginBottom: "5%",
           }}
         >
           코코넛 세안 비누
@@ -99,7 +99,13 @@ export default function Highlight() {
           marginBottom: "5%",
         }}
       >
-        <img src="/images/buy.png" alt="store" width="65%" height="auto" />
+        <img
+          src="/images/buy.png"
+          alt="store"
+          width="65%"
+          height="auto"
+          style={{ marginBottom: "5%" }}
+        />
       </div>
       <nav
         style={{
@@ -134,7 +140,7 @@ export default function Highlight() {
           <li>Q&A</li>
         </ul>
       </nav>
-      <hr style={{margin: "0", padding: "0"}}></hr>
+      <hr style={{ margin: "0", padding: "0" }}></hr>
     </>
   );
 }
