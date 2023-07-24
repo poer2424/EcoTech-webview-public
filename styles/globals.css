@@ -1,0 +1,19 @@
+@font-face {
+  font-family: "gaegu";
+  src: url("/fonts/Gaegu-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "nanumgothic";
+  src: url("/fonts/NanumGothic.otf") format("truetype");
+}
+
+@font-face {
+  font-family: "nanumgothic_exbold";
+  src: url("/fonts/NanumGothicExtraBold") format("truetype");
+}
+
+@font-face {
+  font-family: "cutefont";
+  src: url("/fonts/CuteFont-Regular.ttf") format("truetype");
+}

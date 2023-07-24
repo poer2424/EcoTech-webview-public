@@ -1,0 +1,10 @@
+@font-face {
+  font-family: "omyu_pretty";
+  src: url("/fonts/omyu_pretty.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: "omyu_pretty", sans-serif;
+}
