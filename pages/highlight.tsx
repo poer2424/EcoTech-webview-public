@@ -30,7 +30,7 @@ export default function Highlight() {
           />
         </div>
       </div>
-      <div style={{ position: "relative", width: "100%", marginBottom: "4%" }}>
+      <div style={{ position: "relative", width: "100%", marginBottom: "15%" }}>
         <img src="/images/line2.png" alt="tree" width="100%" height="auto" />
         <nav
           style={{
@@ -85,7 +85,7 @@ export default function Highlight() {
             fontFamily: "nanumgothic_exbold",
             fontWeight: "bolder",
             fontSize: "1.5em",
-            marginBottom: "5%",
+            marginBottom: "10%",
           }}
         >
           6,000 원
@@ -102,7 +102,7 @@ export default function Highlight() {
         <img
           src="/images/buy.png"
           alt="store"
-          width="65%"
+          width="80%"
           height="auto"
           style={{ marginBottom: "5%" }}
         />
