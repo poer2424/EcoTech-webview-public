@@ -13,15 +13,15 @@ export default function Highlight() {
           padding: "2%",
         }}
       >
-        <div style={{ width: "5%" }}>
+        <div style={{ width: "7%" }}>
           <img src="/images/store.png" alt="store" width="100%" height="auto" />
         </div>
         <div>
-          <h1 style={{ fontFamily: "cutefont", color: "#2CBD0F" }}>
+          <h1 style={{ fontFamily: "omyu_pretty", color: "#4E554C" }}>
             에코 스토어
           </h1>
         </div>
-        <div style={{ width: "7%" }}>
+        <div style={{ width: "10%" }}>
           <img
             src="/images/search.png"
             alt="search"
@@ -30,52 +30,42 @@ export default function Highlight() {
           />
         </div>
       </div>
-      <div style={{ position: "relative", width: "100%", marginBottom: "15%" }}>
-        <img src="/images/line2.png" alt="tree" width="100%" height="auto" />
-        <nav
+      <nav
+        style={{
+          display: "flex",
+          justifyContent: "space-between",
+          padding: "2%",
+          marginBottom: "13%"
+        }}
+      >
+        <ul
           style={{
-            fontFamily: "nanumgothic",
-            fontSize: "0.6em",
+            listStyle: "none",
+            padding: "0",
             display: "flex",
-            justifyContent: "space-between",
-            padding: "2%",
-            position: "absolute", // position을 absolute로 설정
-            top: "45%", // 이미지 중앙에 배치하려면 top과 left를 각각 50%로 설정
-            left: "50%",
-            transform: "translate(-50%, -50%)", // 이를 통해 정확히 중앙으로 이동
-            color: "black", // 이미지 위의 텍스트가 보이게 하려면 텍스트 색상을 변경해야 합니다.
-            width: "80%", // 컨테이너의 너비를 줄입니다.
+            justifyContent: "space-around",
+            width: "100%",
+            fontSize: "1em",
           }}
         >
-          <ul
-            style={{
-              listStyle: "none",
-              padding: "0",
-              display: "flex",
-              justifyContent: "space-between",
-              width: "100%",
-              fontSize: "1.5em",
-            }}
-          >
-            <li>베스트</li>
-            <li>주방용품</li>
-            <li>바디/스킨케어</li>
-            <li>생활용품</li>
-          </ul>
-        </nav>
-      </div>
+          <li>베스트</li>
+          <li>주방용품</li>
+          <li>바디/스킨케어</li>
+          <li>생활용품</li>
+        </ul>
+      </nav>
       <div style={{ textAlign: "center" }}>
         <img
           src="/images/product4_x3.png"
           alt="product image"
-          style={{ width: "80%", objectFit: "cover", marginBottom: "8%" }}
+          style={{ width: "80%", objectFit: "cover", marginBottom: "20%" }}
         />
         <h2
           style={{
             fontFamily: "nanumgothic",
             fontWeight: "bold",
             fontSize: "1.5em",
-            marginBottom: "5%",
+            marginBottom: "2%",
           }}
         >
           코코넛 세안 비누
@@ -85,7 +75,7 @@ export default function Highlight() {
             fontFamily: "nanumgothic_exbold",
             fontWeight: "bolder",
             fontSize: "1.5em",
-            marginBottom: "10%",
+            marginBottom: "13%",
           }}
         >
           6,000 원

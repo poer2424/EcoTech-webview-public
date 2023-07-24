@@ -41,7 +41,7 @@ export default function Home() {
           padding: "2%",
         }}
       >
-        <div style={{ width: "5%" }}>
+        <div style={{ width: "7%" }}>
           <img src="/images/store.png" alt="store" width="100%" height="auto" />
         </div>
         <div>
@@ -49,7 +49,7 @@ export default function Home() {
             에코 스토어
           </h1>
         </div>
-        <div style={{ width: "7%" }}>
+        <div style={{ width: "10%" }}>
           <img
             src="/images/search.png"
             alt="search"
@@ -98,7 +98,6 @@ export default function Home() {
               fontFamily: "gaegu",
               textAlign: "start",
               fontSize: "150%",
-              textShadow: "0 4px 4px rgba(0, 0, 0, 0.25)",
             }}
           >
             &nbsp;&nbsp;오늘의 상품
@@ -108,7 +107,6 @@ export default function Home() {
               fontFamily: "nanumgothic",
               fontSize: "100%",
               color: "#CCCCCC",
-              textShadow: "0 4px 4px rgba(0, 0, 0, 0.25)",
             }}
           >
             광고&nbsp;&nbsp;
@@ -142,7 +140,6 @@ export default function Home() {
                 style={{
                   fontSize: "90%",
                   fontWeight: "bold",
-                  textShadow: "0 4px 4px rgba(0, 0, 0, 0.25)",
                   marginBottom: "3%",
                 }}
               >
@@ -179,7 +176,6 @@ export default function Home() {
               fontFamily: "cutefont",
               fontSize: "150%",
               color: "#FFD600",
-              textShadow: "0 4px 4px rgba(0, 0, 0, 0.25)",
             }}
           >
             더보기&nbsp;&nbsp;
